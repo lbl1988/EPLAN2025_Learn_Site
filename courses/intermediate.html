@@ -12,6 +12,7 @@
   <div class="nav-inner">
     <a class="brand" href="../index.html"><span class="dot"></span>EPLAN 2025 学习站</a>
     <nav class="nav-links">
+      <a href="../study.html">学习中心</a>
       <a href="beginner.html">入门篇</a>
       <a href="intermediate.html">进阶篇</a>
       <a href="advanced.html">精通篇</a>
@@ -45,38 +46,38 @@
 
       <div class="grid g2">
 
-        <div class="card">
+        <div class="card" id="topic-1">
           <span class="num-badge">1</span>
           <h3>宏：窗口宏 / 符号宏 / 页面宏</h3>
           <p>三种宏的适用场景、宏项目与值集、宏的创建与插入、宏的占位符与属性传递。</p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-2">
           <span class="num-badge">2</span>
           <h3>部件管理</h3>
           <p>部件库结构、属性字段、功能模板、图形宏绑定、批量导入（CSV / Excel）、与 EPLAN Data Portal 集成。</p>
           <p style="margin-top:10px"><a href="../engineering/index.html#parts">🔧 工程化详解 →</a></p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-3">
           <span class="num-badge">3</span>
           <h3>端子排</h3>
           <p>端子排定义、多层端子、端子排导航器、端子排图表生成、附件与跳接片。</p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-4">
           <span class="num-badge">4</span>
           <h3>电缆</h3>
           <p>电缆定义、芯线分配、屏蔽层、连接与连接定义点、电缆图表与汇总。</p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-5">
           <span class="num-badge">5</span>
           <h3>PLC</h3>
           <p>PLC 盒子与连接点、数字量 / 模拟量、编址、PLC 总览页、与 TIA Portal / Codesys 的数据交换。</p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-6">
           <span class="tag">配套</span>
           <span class="num-badge">6</span>
           <h3>报表生成</h3>
@@ -84,7 +85,7 @@
           <p style="margin-top:10px"><a href="../engineering/index.html#report">🔧 工程化详解 →</a></p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-7">
           <span class="tag">配套</span>
           <span class="num-badge">7</span>
           <h3>2025 新功能 · 评论导航器 / 宏预览</h3>
@@ -92,7 +93,7 @@
           <p style="margin-top:10px"><a href="../videos/index.html#p16">🎬 宏系统 19:36 / 42:33 →</a></p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-8">
           <span class="num-badge">8</span>
           <h3>检查与消息管理</h3>
           <p>项目检查配置、错误导航器、消息管理、逻辑检查（开路 / 短路 / 重名）、批处理任务。</p>
@@ -148,5 +149,7 @@
 
 <script src="../js/history.js"></script>
 <script>EplanHistory.autoBrowse()</script>
+<script src="../js/topics.js"></script>
+<script src="../js/study.js"></script>
 </body>
 </html>

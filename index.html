@@ -13,6 +13,7 @@
   <div class="nav-inner">
     <a class="brand" href="index.html"><span class="dot"></span>EPLAN 2025 学习站</a>
     <nav class="nav-links">
+      <a href="study.html">学习中心</a>
       <a href="courses/beginner.html">入门篇</a>
       <a href="courses/intermediate.html">进阶篇</a>
       <a href="courses/advanced.html">精通篇</a>
@@ -25,24 +26,37 @@
   </div>
 </header>
 
-<section class="hero">
+<section class="hero ep-home">
   <div class="wrap">
-    <span class="eyebrow" style="color:#7dd3fc">EPLAN Platform 2025 · Electric P8</span>
-    <h1>用 三阶主线 + 工程化交付 的方式<br>系统性掌握 EPLAN Electric P8 2025</h1>
-    <p>从符号插入到端子排、从宏复用到 BOM 报表、从 2D 原理图到 3D Pro Panel 布局。配套全网最权威视频内嵌播放，浏览器里就能边看边学，看完即可独立交付项目。</p>
-    <div class="cta">
-      <a class="btn btn-primary" href="courses/beginner.html">🚀 开始学习 · 入门篇</a>
-      <a class="btn btn-ghost" href="videos/index.html">🎬 进入视频中心</a>
-      <a class="btn btn-ghost" href="resources/index.html">📦 下载配套工程</a>
+    <div>
+      <span class="eyebrow">ELECTRIC P8　 /　2025</span>
+      <h1>从第一张原理图<br>到整套项目交付</h1>
+      <p>按 24 个主题学习电气设计。查找符号、练习端子编排、核对部件清单，每一课都配有自测和解析。</p>
+      <div class="cta"><a class="btn btn-primary" id="continue" href="study.html">进入学习中心 →</a>
+        <a class="btn btn-ghost" href="courses/beginner.html#topic-8">电机启停练习</a>
+      </div>
     </div>
-    <div class="stats">
-      <div><div class="num">3</div><div class="lbl">三阶课程主线</div></div>
-      <div><div class="num">24</div><div class="lbl">主题模块</div></div>
-      <div><div class="num">142</div><div class="lbl">精选课程</div></div>
-      <div><div class="num">6</div><div class="lbl">工程化能力模块</div></div>
-    </div>
+    <a class="drawing" href="courses/beginner.html#topic-8" aria-label="打开电机启停原理图课程">
+      <svg viewBox="0 0 470 320" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <g stroke-width="1" opacity=".42"><path d="M20 37H450M20 268H450M43 19V291M427 19V291M235 52V251" stroke-dasharray="5 4"/>
+          <path d="M80 69H390M80 63V75M390 63V75M80 96V56M390 96V56"/></g>
+        <path d="M105 131H126M180 131H193M200 131H211M259 131H270M285 131H296M346 131H357"/>
+        <path d="M174 131L130 108M150 115V91M138 91H162"/>
+        <path stroke-dasharray="2 6" opacity=".7" d="M80 220H390M80 232H390M80 244H390"/>
+        <g stroke="#74f4d3"><circle cx="130" cy="131" r="4"/><circle cx="176" cy="131" r="4"/>
+          <rect x="211" y="114" width="48" height="34"/><circle cx="321" cy="131" r="25"/></g>
+        <g fill="currentColor" stroke="none" font-family="Consolas,monospace" text-anchor="middle" font-size="14">
+          <text x="153" y="181">-SB</text><text x="235" y="181">-KM</text><text x="321" y="181">-M</text>
+          <text x="321" y="139" font-size="23">M</text>
+          <text x="235" y="60">01 / 08</text><text x="138" y="301">SYMBOL STUDY</text><text x="365" y="301">P8 · 2025</text>
+        </g>
+      </svg>
+      <span>符号识读练习　 /　按钮 · 线圈 · 电机</span>
+    </a>
   </div>
 </section>
+<script src="js/topics.js"></script>
+<script src="js/study.js"></script>
 
 <main>
 
@@ -50,8 +64,8 @@
   <section class="section">
     <div class="wrap">
       <span class="eyebrow">学习架构一览</span>
-      <h2>三层体系：入门打基础 · 进阶搞架构 · 精通攻交付</h2>
-      <p class="lead"><strong>工程化能力横向贯穿</strong>，确保学完能直接落地项目。绿色"配套"标记的主题均已提供示例工程或视频内嵌。</p>
+      <h2>按阶段选择课程</h2>
+      <p class="lead"><strong>工程化能力横向贯穿</strong>，可结合练习逐项复习。绿色"配套"标记的主题均已提供示例工程或视频内嵌。</p>
 
       <div class="stage">
         <div class="title"><h3>① 入门篇 · 约 2 周</h3><span class="meta">打基础 · 软件界面与原理图绘制</span></div>
@@ -62,7 +76,7 @@
           <li>符号库与 IEC 符号、插入符号、设备标识 (DT)</li>
           <li>连接与连接定义点、自动连线、电位传递</li>
           <li>中断点与跨页连接、T 形连接</li>
-          <li>项目模板（GB / IEC / NFPA / GOST）选择</li>
+          <li>设备标识与项目命名规则</li>
           <li><span class="配套-mark">● 配套</span> 第一个项目：电机启停原理图</li>
         </ul>
         <p style="margin-top:14px"><a class="btn btn-brand" href="courses/beginner.html">进入入门篇 →</a></p>

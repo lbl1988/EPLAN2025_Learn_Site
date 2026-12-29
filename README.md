@@ -12,9 +12,25 @@
 
 </div>
 
+## Render 静态站
+
+从 [学习中心](study.html) 检索 24 个主题，按阶段、收藏、完成情况或错题筛选。每个课程主题可以直接自测并查看解析。浏览器本机保存学习状态和原有观看历史，清除站点数据会重置记录。BOM 示例 CSV 随站发布，视频仍通过 B 站加载，播放取决于网络和来源站权限。
+
+服务配置在仓库根目录的 [render.yaml](render.yaml)。在 [Render](https://render.com/docs/static-sites) 新建 Static Site，连接本仓库 main 分支。Root Directory 留空，Build Command 填 `node build.mjs`，Publish Directory 填 `dist`。也可以直接使用 Blueprint 创建独立站点。不要发布仓库根目录。
+
+本地验证使用 Node.js 22 和 Python 3。测试脚本不安装前端依赖。
+
+```sh
+node build.mjs
+node --test static.test.cjs
+python -m http.server 8080 --directory dist
+```
+
+访问 http://localhost:8080/ 。线上只需静态托管，不需要启动服务端。
+
 ---
 
-> 参照 [tia-learn-site.onrender.com](https://tia-learn-site.onrender.com/)（西门子 TIA Portal 学习站）范式构建的 EPLAN Electric P8 2025 主题学习站。三阶课程主线 + 工程化能力横向贯穿，全网最权威视频已内嵌播放（移动端不跳转 B 站 App，符合直放偏好）。
+> 课程围绕电气原理图、部件管理、报表和三维布局展开。
 
 ## 快速开始
 
@@ -68,7 +84,7 @@ EPLAN2025_Learn_Site/
 纯静态站点，无后端依赖，可一键部署到任意静态托管：
 
 - **GitHub Pages**：仓库 Settings → Pages → Source 选 `main` / `/(root)`，访问 `https://lbl1988.github.io/EPLAN2025_Learn_Site/`
-- **Render / Netlify / Vercel**：连接本仓库，构建命令留空，发布目录 `.`
+- **Render / Netlify / Vercel** 使用 `node build.mjs` 构建并发布 `dist`。
 
 ---
 
@@ -88,7 +104,7 @@ EPLAN Electric P8 是全球电气工程师公认的行业级 ECAD 软件，2025 
 
 本项目目标：参照 TIA Portal 学习站的"三阶主线 + 工程化交付"成熟范式，构建一个 **EPLAN 2025 主题学习站**，把全网最权威的视频资源汇聚并**直接内嵌到网页内播放**（移动端不跳转 B 站 App，符合用户偏好），辅以课程大纲、工程化能力模块、资源下载，做到"看完即可上手项目"。
 
-## 二、参考网站结构分析（tia-learn-site.onrender.com）
+## 二、学习站结构
 
 | 维度 | 设计要点 | 本项目沿用方案 |
 | --- | --- | --- |

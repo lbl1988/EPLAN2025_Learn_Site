@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: eplan-2025-lbl1988
+    runtime: static
+    branch: main
+    buildCommand: node build.mjs
+    staticPublishPath: ./dist
+    headers:
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff

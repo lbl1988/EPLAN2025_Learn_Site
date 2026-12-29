@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>学习中心 · EPLAN 2025 学习站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><span class="dot"></span>EPLAN 2025 学习站</a>
+    <nav class="nav-links">
+      <a href="study.html" aria-current="page">学习中心</a><a href="courses/beginner.html">入门篇</a>
+      <a href="courses/intermediate.html">进阶篇</a><a href="courses/advanced.html">精通篇</a>
+      <a href="engineering/index.html">工程化</a><a href="videos/index.html">视频中心</a>
+      <a href="resources/index.html">资源下载</a><a href="history.html">我的记录</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap ep-study">
+  <section class="ep-head">
+    <div><span class="eyebrow">EPLAN 2025　/　24 个主题</span>
+    <h1>学习中心</h1><p>每个主题都可以自测。学习记录和收藏仅保存在当前浏览器。</p></div>
+    <div class="ep-completion"><label for="finished" id="total"></label>
+    <progress id="finished" max="24" value="0"></progress><a id="continue" href="courses/beginner.html#topic-1">开始学习 →</a></div>
+  </section>
+  <div class="ep-controls">
+    <input type="search" placeholder="查找端子、宏、BOM…" id="search" aria-label="搜索课程">
+    <select id="stage" aria-label="课程阶段"><option value="">全部阶段</option><option value="入门">入门篇</option><option value="进阶">进阶篇</option><option value="精通">精通篇</option></select>
+    <select id="filter" aria-label="学习状态"><option value="">全部状态</option><option value="star">已收藏</option><option value="done">已完成</option><option value="todo">未完成</option><option value="review">答错待复习</option></select>
+    <button type="button" id="clear">清除筛选</button>
+  </div>
+  <p id="count" role="status"></p>
+  <section id="list" class="grid g2" aria-label="主题列表"></section>
+</main>
+<script src="js/history.js"></script>
+<script>EplanHistory.autoBrowse()</script>
+<script src="js/topics.js"></script>
+<script src="js/study.js"></script>
+</body>
+</html>

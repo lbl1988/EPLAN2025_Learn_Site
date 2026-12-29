@@ -13,6 +13,7 @@
   <div class="nav-inner">
     <a class="brand" href="../index.html"><span class="dot"></span>EPLAN 2025 学习站</a>
     <nav class="nav-links">
+      <a href="../study.html">学习中心</a>
       <a href="beginner.html">入门篇</a>
       <a href="intermediate.html">进阶篇</a>
       <a href="advanced.html">精通篇</a>
@@ -46,7 +47,7 @@
 
       <div class="grid g2">
 
-        <div class="card">
+        <div class="card" id="topic-1">
           <span class="num-badge">1</span>
           <h3>EPLAN 平台与 Electric P8 概念</h3>
           <p>ECAD vs CAD 的本质区别、EPLAN 平台模块总览（Electric P8 / Preplanning / Pro Panel / Harness proD / Cable proD / EEC）。</p>
@@ -66,7 +67,7 @@
           <p style="margin-top:10px"><a href="../videos/index.html#p1">🎬 第 1 讲 →</a></p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-2">
           <span class="num-badge">2</span>
           <h3>项目结构：项目 / 页 / 页类型 / 图框 / 层</h3>
           <p>项目驱动的组织方式，页类型（多线原理图 / 总览 / 端子排图表 / 电缆图表 / 部件清单），图框与层的概念与作用。</p>
@@ -93,7 +94,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-3">
           <span class="num-badge">3</span>
           <h3>界面分区与导航器</h3>
           <p>页导航器、设备导航器、端子排导航器、电缆导航器、插入中心、部件管理、属性面板。理解 EPLAN "对象 + 属性" 模型。</p>
@@ -119,7 +120,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-4">
           <span class="num-badge">4</span>
           <h3>符号库与 IEC 符号</h3>
           <p>IEC 符号标准、插入符号的多种方式（插入中心 / 路径 / 直接）、符号与功能的关系、功能定义。</p>
@@ -140,7 +141,7 @@
           <p style="margin-top:10px"><a href="../videos/index.html#p120">🎬 符号库 →</a></p>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-5">
           <span class="num-badge">5</span>
           <h3>设备标识 (DT) 与命名规则</h3>
           <p>设备标识符 (DT)、自动编号、ID 范围、命名规则配置（依据 GB/IEC 标准）。</p>
@@ -160,7 +161,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-6">
           <span class="num-badge">6</span>
           <h3>连接与连接定义点</h3>
           <p>自动连接、连接定义点、电位传递、连接颜色与编号、刷新连接。</p>
@@ -180,7 +181,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-7">
           <span class="num-badge">7</span>
           <h3>中断点与跨页连接</h3>
           <p>中断点的关联与排序、跨页连接的规范、T 形连接、连接导航器的使用。</p>
@@ -200,7 +201,7 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" id="topic-8">
           <span class="tag">配套</span>
           <span class="num-badge">8</span>
           <h3>第一个项目：电机启停原理图</h3>
@@ -264,5 +265,7 @@
 
 <script src="../js/history.js"></script>
 <script>EplanHistory.autoBrowse()</script>
+<script src="../js/topics.js"></script>
+<script src="../js/study.js"></script>
 </body>
 </html>
